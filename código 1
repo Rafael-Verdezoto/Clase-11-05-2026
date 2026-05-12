@@ -1,18 +1,21 @@
-# Definimos las variables de entrada
-x = 10
-y = 5
+def calcular_variante_z(num1, num2, variante_x):
+    # Primero sumamos los dos números
+    suma = num1 + num2
+    
+    # Luego multiplicamos el resultado por la variante x
+    resultado_z = suma * variante_x
+    
+    return resultado_z
 
-# Realizamos la suma y asignamos el resultado a la variante z
-z = x + y
+# Ejemplo de uso 
+# Definimos los valores
+a = 5
+b = 10
+x = 2
+
+# Ejecutamos la función
+z = calcular_variante_z(a, b, x)
 
 # Mostramos el resultado
-print(f"La suma de {x} + {y} es igual a {z}")
-
-# Solicitar datos al usuario
-x = float(input("Ingresa el valor de x: "))
-y = float(input("Ingresa el valor de y: "))
-
-# Calcular z
-z = x + y
-
-print(f"El resultado de la variante z es: {z}")
+print(f"La suma de {a} + {b} es {a + b}")
+print(f"El producto de esa suma por la variante x ({x}) es: {z}")
