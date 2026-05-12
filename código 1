@@ -1,0 +1,18 @@
+# Definimos las variables de entrada
+x = 10
+y = 5
+
+# Realizamos la suma y asignamos el resultado a la variante z
+z = x + y
+
+# Mostramos el resultado
+print(f"La suma de {x} + {y} es igual a {z}")
+
+# Solicitar datos al usuario
+x = float(input("Ingresa el valor de x: "))
+y = float(input("Ingresa el valor de y: "))
+
+# Calcular z
+z = x + y
+
+print(f"El resultado de la variante z es: {z}")
